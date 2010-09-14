@@ -1,1 +1,2 @@
-Welcome to the neo4j-spatial wiki!
+Currently most content is available on the main Neo4j wiki at:
+http://wiki.neo4j.org/content/Neo4j_Spatial
