@@ -1,1 +1,8 @@
-Currently most content is available on the main "Neo4j wiki":http://wiki.neo4j.org/content/Neo4j_Spatial
+Currently most content is available on the "Neo4j Spatial Github front page":https://github.com/neo4j/spatial, or on some of these links, resurrected from the old Wiki. If you find them useful PLEASE contribute updated content to this wiki instead!
+
+
+* "uDig and Neo4j Spatial info":http://oss.infoscience.co.jp/neo4j/wiki.neo4j.org/content/Neo4j_Spatial_in_uDig.html
+* "uDig and GeoServer":http://oss.infoscience.co.jp/neo4j/wiki.neo4j.org/content/Neo4j_Spatial_in_GeoServer.html
+* "The uDig Neo4j plugin":https://gitorious.org/udig-community/neo4j/source/022a911e625db0cdf2542b1a4c4ce9bacaca0f00:
+
+on the main "Neo4j spatial page":https://github.com/neo4j/spatial
